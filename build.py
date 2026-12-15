@@ -83,6 +83,7 @@ LAYOUT = """<!DOCTYPE html>
           <li><a href="about.html">About</a></li>
           <li><a href="government.html">Government buyers</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://esiq1.com">ESiQ platform</a></li>
         </ul>
       </div>
       <div>
