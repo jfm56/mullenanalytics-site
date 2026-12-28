@@ -17,7 +17,6 @@ PAGES = ROOT / "src" / "pages"
 COMPANY = "Mullen Analytics & AI Consulting LLC"
 PHONE = "732-998-3997"
 EMAIL = "jmullen@mullenanalytics.com"
-SCHEDULE = "https://calendar.app.google/4JuyKX7s75GmJT5u9"
 
 NAV = [
     ("services.html", "Services", "services"),
@@ -37,9 +36,6 @@ LAYOUT = """<!DOCTYPE html>
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
@@ -71,7 +67,6 @@ LAYOUT = """<!DOCTYPE html>
         <ul>
           <li><a href="mailto:{email}">{email}</a></li>
           <li><a href="tel:+1{phone_digits}">{phone}</a></li>
-          <li><a href="{schedule}">Schedule a call</a></li>
           <li><a href="https://www.linkedin.com/company/mullen-analytics">LinkedIn</a></li>
         </ul>
       </div>
@@ -121,7 +116,6 @@ def build():
             email=EMAIL,
             phone=PHONE,
             phone_digits=PHONE.replace("-", ""),
-            schedule=SCHEDULE,
         )
         (ROOT / src.name).write_text(page, encoding="utf-8")
         print("built", src.name)

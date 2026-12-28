@@ -10,7 +10,7 @@ Double-click `index.html`. No install is needed.
 ## Edit a page
 
 1. Edit the page body in `src/pages/` (one file per page).
-2. Shared header, footer, phone, email and scheduling link are in `build.py`.
+2. Shared header, footer, phone and email are in `build.py`.
 3. Run `python build.py` to rebuild the pages in the project root.
 4. Styles are in `css/site.css`.
 
